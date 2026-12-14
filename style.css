@@ -150,6 +150,25 @@ a:hover { color: var(--blue-d); }
 .pager { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
 .pager a { font-weight: 600; text-decoration: none; }
 
+
+/* links & outputs ------------------------------------------------------- */
+.small { font-size: .9rem; }
+.link-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+.link-card { display: flex; align-items: center; gap: .9rem; padding: 1rem 1.1rem; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: inherit; text-decoration: none; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.link-card:hover { color: inherit; transform: translateY(-2px); box-shadow: var(--shadow); border-color: #c9d4f4; }
+.lc-icon { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--grad); }
+.lc-icon svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.lc-proc .lc-icon { background: linear-gradient(120deg, var(--coral), #ff8a5c); }
+.lc-issue .lc-icon { background: linear-gradient(120deg, var(--teal), #26e0a1); }
+.lc-text { display: flex; flex-direction: column; flex: 1; line-height: 1.3; }
+.lc-text small { color: var(--muted); font-size: .86rem; margin-top: .15rem; }
+.lc-arrow { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #eef2ff; color: var(--blue); font-weight: 700; }
+.badges { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .5rem !important; }
+.badge { display: inline-block; padding: .1rem .6rem; border-radius: 999px; font-size: .75rem; font-weight: 700; white-space: nowrap; vertical-align: middle; }
+.badge-online { background: #fff4d6; color: #8a6100; }
+.badge-proc { background: #ffe8ed; color: #c2264a; }
+.badge-issue { background: #dcf7f2; color: #00796a; }
+
 /* people ------------------------------------------------------------- */
 .committee { margin-bottom: 2.5rem; }
 .people { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .4rem 1.6rem; }
